@@ -1,0 +1,53 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #6c63ff, #a29bfe);
+  text-align: center;
+}
+
+.carte {
+  background: white;
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  animation: apparaitre 1s;
+}
+
+h1 {
+  color: #6c63ff;
+}
+
+#mdp {
+  width: 90%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #6c63ff;
+  border-radius: 5px;
+  text-align: center;
+}
+
+p {
+  color: #555;
+}
+
+button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4b42d6;
+  transform: scale(1.1);
+}
+
+@keyframes apparaitre {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
