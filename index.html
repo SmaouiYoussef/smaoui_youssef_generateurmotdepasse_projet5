@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur de mots de passe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="carte">
+    <h1>🔐 Mot de passe</h1>
+
+    <input type="text" id="mdp" readonly>
+
+    <p>Longueur : <input type="number" id="longueur" value="12" min="4" max="30"></p>
+    <p><input type="checkbox" id="maj" checked> Majuscules</p>
+    <p><input type="checkbox" id="chiffres" checked> Chiffres</p>
+    <p><input type="checkbox" id="symboles"> Symboles</p>
+
+    <button onclick="generer()">Générer</button>
+    <button onclick="copier()">Copier</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
